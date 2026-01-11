@@ -1,0 +1,12 @@
+app:
+  name: My Awesome App
+  timeout: 7000
+  features:
+    beta: true
+    new-ui: false
+  servers:
+    - api.dev.com
+    - api.prod.com
+  endpoints:
+    login: /login
+    logout: /logout
